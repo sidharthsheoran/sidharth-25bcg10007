@@ -1,5 +1,5 @@
 Simple Task Manager (Python)
-
+Author => Sidharth 
 This is a beginner-friendly Python program that allows you to manage your daily tasks directly through the terminal.
 You can add, update, delete, and view tasks easily using a menu-based system.
 
