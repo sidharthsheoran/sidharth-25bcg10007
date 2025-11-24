@@ -22,11 +22,14 @@ Includes input validation to avoid crashes
 🖼️ Screenshots
 Program Code Preview
 
-![Code Screenshot 1](/mnt/data/Screenshot 2025-11-24 233143.png)
+<img width="653" height="484" alt="Screenshot 2025-11-24 233322" src="https://github.com/user-attachments/assets/296db241-b5fc-4e28-8ce9-e4f910f96e13" />
 
-![Code Screenshot 2](/mnt/data/Screenshot 2025-11-24 233156.png)
 
-![Code Screenshot 3](/mnt/data/Screenshot 2025-11-24 233322.png)
+<img width="747" height="851" alt="Screenshot 2025-11-24 233156" src="https://github.com/user-attachments/assets/a8c1e746-e675-4a2e-8460-1cfa36761efe" />
+
+
+<img width="816" height="875" alt="Screenshot 2025-11-24 233143" src="https://github.com/user-attachments/assets/62dac9e9-f53e-411e-9ecf-433ca7cf9c6f" />
+
 
 ▶️ How the Program Works
 
